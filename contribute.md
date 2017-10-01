@@ -4,6 +4,12 @@ The contribution structure at **Cosmos** has been kept as simple as possible.
 
 **Note**: Before you start working on an issue, kindly state what you are doing specifically in the concerned issue or create a new issue. If multiple users end up making the pull request for the same task, the person who informed everyone in the issue first will be given preference. 
 
+Every code contribution must contain the following comment as a part of it:
+
+`/*`
+` Part of Cosmos by OpenGenus Foundation`
+`*/`
+
 There are 3 basic types of contribution:
 
 * # Add code for a particular category
