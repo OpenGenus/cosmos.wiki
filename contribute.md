@@ -1,0 +1,26 @@
+# Contribution guidelines
+
+The contribution structure at **Cosmos** has been kept as simple as possible. 
+
+There are 3 basic types of contribution:
+
+* # Add code for a particular category
+
+In this contribution type, one submits a pull request consisting of a code in a particular language. We accept every language as in our community, we will always find someone who used even the most esoteric or unknown language. To name a few language, you must try to add a contribution in `C`, `C++`, `Java`, `Python`, `Go`, `JavaScript` and many others.
+
+For instance, this [code Binary search in Java](https://github.com/OpenGenus/cosmos/blob/master/code/search/binary_search/binary_search.java) is in this category.
+
+* # Add a code category
+
+In this contribution, one create a code category which will hold codes solving the problem at hand in various languages. 
+
+For instance, this [category binary search](https://github.com/OpenGenus/cosmos/tree/master/code/search/binary_search) is in this category.
+
+* # Add an explanation for code category
+
+In this contribution, one must provide an explanation to a code category in markdown format under the code category folder.
+
+---
+
+All pull requests are reviewed by maintainers and we are ready to help if you get stuck. Join us at [Slack](http://slack.opengenus.org/) and let us know.
+
