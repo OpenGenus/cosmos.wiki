@@ -1,8 +1,12 @@
 # Contribution guidelines
 
-The contribution structure at **Cosmos** has been kept as simple as possible. 
+The contribution structure at **Cosmos** has been kept as simple as possible. 😄 
 
 **Note**: Before you start working on an issue, kindly state what you are doing specifically in the concerned issue or create a new issue. If multiple users end up making the pull request for the same task, the person who informed everyone in the issue first will be given preference. 
+
+**You can create your own issue to add a content which you do not see in the current code base** 🎉 
+
+Kindly browse through the code base to ensure that what you intend to implement does not exist already. 
 
 Every code contribution must contain the following comment as a part of it:
 
