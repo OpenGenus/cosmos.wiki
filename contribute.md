@@ -19,7 +19,7 @@ There are 3 basic types of contribution:
 
 * # Add code for a particular category
 
-In this contribution type, one submits a pull request consisting of a code in a particular language. We accept every language as in our community, we will always find someone who used even the most esoteric or unknown language. To name a few language, you must try to add a contribution in `C`, `C++`, `Java`, `Python`, `Go`, `JavaScript` and many others.
+In this contribution type, one submits a pull request consisting of a code in a particular language. We accept every language as in our community, we will always find someone who used even the most esoteric or unknown language. To name a few language, you must try to add a contribution in `C`, `C++`, `Java`, `Python`, `Go`, `JavaScript`, `C#`, `Swift`, `F#` and many others.
 
 For instance, this [code Binary search in Java](https://github.com/OpenGenus/cosmos/blob/master/code/search/binary_search/binary_search.java) is in this category.
 
