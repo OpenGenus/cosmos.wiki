@@ -37,3 +37,23 @@ In this contribution, one must provide an explanation to a code category in mark
 
 All pull requests are reviewed by maintainers and we are ready to help if you get stuck. Join us at [Slack](http://slack.opengenus.org/) and let us know.
 
+---
+
+## Category Readme Template
+
+`<category_name>`
+
+`<description>`
+
+`<footer>`
+
+The format of the footer should be:
+
+---
+
+<p align="center">
+	A massive collaborative effort by <a href="https://github.com/OpenGenus/cosmos">OpenGenus Foundation</a> 
+</p>
+
+---
+
