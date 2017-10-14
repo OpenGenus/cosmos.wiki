@@ -1,0 +1,12 @@
+# Community Leaders / Maintainers
+
+> Maintainers are your friend forever. 😍 They are vastly different from moderators.
+
+## Community leaders 
+
+Thanks goes to these ❤️ wonderful people who made this possible and are maintaining and driving the _Cosmos_ community further:
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+| [<img src="https://avatars3.githubusercontent.com/u/10634210?v=4" width="100px;"/><br /><sub>Aditya Chatterjee</sub>](https://github.com/AdiChat)<br /> | [<img src="https://avatars2.githubusercontent.com/u/1932305?v=4" width="100px;"/><br /><sub>Hung-Wei Chiu</sub>](https://github.com/hwchiu)<br /> | [<img src="https://avatars2.githubusercontent.com/u/20587669?v=4&s=460" width="100px;"/><br /><sub>Vítor Gomes Chagas</sub>](https://github.com/Vitorvgc)<br /> |
+| :---: | :---: | :---: | 
+<!-- ALL-CONTRIBUTORS-LIST:END -->
