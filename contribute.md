@@ -9,7 +9,7 @@ Kindly browse through the code base to ensure that what you intend to implement 
 
 **Naming convention**: folders and filenames should be in _lowercase_ and each word separated by `_`. Names should be descriptive to certain extend. 👍 
 
-Every code contribution must contain the following comment as a part of it:
+Every code contribution may contain the following comment as a part of it:
 
 `/*`
 ` Part of Cosmos by OpenGenus Foundation`
