@@ -56,7 +56,7 @@ Currently, we have over **700 contributors**
 
 When you contribute, your name with a link (if available) is added to our [contributors list](https://github.com/OpenGenus/cosmos/wiki/contributors).
 
-You can contribute by writing `code`, documentation is form of `installation guides` and `style guides`, making Cosmos search friendly and many others. There are endless possibilities. See few possible ways [here]()
+You can contribute by writing `code`, documentation is form of `installation guides` and `style guides`, making Cosmos search friendly and many others. There are endless possibilities. 
 
 Additionally, you might want to take a look at this [contributing guidelines](https://github.com/OpenGenus/cosmos/wiki/contribute) before you make Cosmos better. 
 
@@ -64,4 +64,4 @@ You may, also, refer to the available [style guides](/guides/coding_style) befor
 
 # License
 
-We believe in freedom and improvement. [GNU General Public License v3.0](https://github.com/AdiChat/cosmos/blob/master/LICENSE)
+We believe in freedom and improvement. [GNU General Public License v3.0](https://github.com/OpenGenus/cosmos/blob/master/LICENSE)
