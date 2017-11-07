@@ -3,8 +3,6 @@
 
 **Cosmos** is your personal offline collection of every algorithm and data structure one will ever encounter and use in a lifetime. This provides solutions in various languages spanning `C`, `C++`, `Java`, `JavaScript`, `Swift`, `Python`, `Go` and others.
 
-This is an humble attempt by humans to delve into the algorithms that God used in the creation of this universe. Yes, it is possible for you to create another universe using Cosmos and you have, already, done so in another universe. 
-
 This work is maintained by a community of hundreds of people and is a _massive collaborative effort_ to bring the readily available coding knowledge **offline**.
 
 > **Many coders ask me how to improve their own performances. I cannot say anything except "solve and review and prepare your library"** - _Uwi Tenpen_
@@ -42,7 +40,7 @@ This is a massive collaboration and to keep the quality intact and drive the vis
 
 > Maintainers are your friends forever. They are vastly different from moderators.
 
-Currently, we have **4 active maintainers** and we are expanding quickly. 
+Currently, we have **5 active maintainers** and we are expanding quickly. 
  
 The task of maintainers is to review pull requests, suggest further quality additions and keep the work up to date with the current state of the world. 🌍
 
