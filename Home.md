@@ -1,5 +1,5 @@
 # Cosmos
-> Algorithms that runs our universe 
+> The universe of algorithm and data structures
 
 **Cosmos** is your personal offline collection of every algorithm and data structure one will ever encounter and use in a lifetime. This provides solutions in various languages spanning `C`, `C++`, `Java`, `JavaScript`, `Swift`, `Python`, `Go` and others.
 
@@ -10,27 +10,31 @@ This work is maintained by a community of hundreds of people and is a _massive c
 # Cosmic Structure
 
 Following is the high-level structure of cosmos:
-* Artificial intelligence :robot: 
-* Backtracking
-* Bit manipulation
-* Cellular automaton 🐚 
-* Compression algorithms
-* Computational geometry :gear: 
-* Cryptography
-* Data structures
-* Divide conquering
-* Dynamic programming
-* Graph algorithms
-* Greedy algorithms
-* Mathematical algorithms
-* Operating system 💻 
-* Randomized algorithms
-* Searching
-* Selecting
-* Sorting
-* Square root decomposition
-* String algorithms
-* Unclassified 👻
+* [Artificial intelligence](/code/artificial_intelligence) :robot: 
+* [Backtracking](/code/backtracking)
+* [Bit manipulation](/code/bit_manipulation)
+* [Cellular automaton](/code/cellular_automaton) 🐚 
+* [Compression algorithms](/code/compression)
+* [Computational geometry](/code/computational_geometry) :gear: 
+* [Cryptography](/code/cryptography)
+* [Data structures](/code/data_structures)
+* [Design pattern](/code/design_pattern)
+* [Divide conquering](/code/divide_conquer)
+* [Dynamic programming](/code/dynamic_programming)
+* [Graph algorithms](/code/graph_algorithms)
+* [Greedy algorithms](/code/greedy_algorithms)
+* [Mathematical algorithms](/code/mathematical_algorithms)  :1234:
+* [Networking](/code/networking)  :globe_with_meridians:
+* [Numerical analysis](/code/numerical_analysis)  :chart_with_upwards_trend:
+* [Online challenges](/code/online_challenges)
+* [Operating system](/code/operating_system) 💻 
+* [Randomized algorithms](/code/randomized_algorithms)  :slot_machine:
+* [Searching](/code/search)
+* [Selecting](/code/selection_algorithms)
+* [Sorting](/code/sorting)
+* [Square root decomposition](/code/square_root_decomposition)
+* [String algorithms](/code/string_algorithms)
+* [Unclassified](/code/unclassified) 👻
 
 Each type has several hundreds of problems with solutions in several languages spanning `C`, `C++`, `Java`, `Python`, `Go` and others.
 
@@ -46,7 +50,7 @@ The task of maintainers is to review pull requests, suggest further quality addi
 
 [Check out our current maintainers](https://github.com/OpenGenus/cosmos/wiki/maintainers)
 
-Let us know if you would like to be a maintainer in the Slack channel *#algorithms* and we will review and add you upon subsequent contributions. [Join us at Slack](https://opengenus.slack.com).
+Let us know if you would like to be a maintainer in the Slack channel *#algorithms* and we will review and add you upon subsequent contributions. To join our massive community at [Slack](https://opengenus.slack.com) open an issue [here](https://github.com/OpenGenus/OpenGenus-Slack).
 
 # Contributors
 
