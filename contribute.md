@@ -10,6 +10,8 @@ If you have made a contribution, congratulations :tada: You need to follow these
 
 :thinking: What's next?: Go on to make your next contribution and continue enjoying and learning!
 
+As you continue your journey :steam_locomotive: in making Cosmos better, you will enjoy additional rights. 
+
 ### Read on to find out how to make a great contribution:
 
 **Note**: Before you start working on an issue, kindly state what you are doing specifically in the concerned issue or create a new issue. If multiple users end up making the pull request for the same task, the person who informed everyone in the issue first will be given preference. 
