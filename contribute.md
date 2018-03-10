@@ -1,4 +1,4 @@
-# Contribution guidelines
+# Contribution guidelines :sparkles: 
 
 The contribution structure at **Cosmos** has been kept as simple as possible. 😄 
 
@@ -48,6 +48,8 @@ For instance, this [category binary search](https://github.com/OpenGenus/cosmos/
 * # Add an explanation for code category
 
 In this contribution, one must provide an explanation to a code category in markdown format under the code category folder. This is very important contribution in making the learning experience better. 
+
+Take a look at this [**wonderful documentation template**](https://github.com/OpenGenus/cosmos/wiki/documentation_template)
 
 ---
 
