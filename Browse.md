@@ -2,6 +2,33 @@
 
 Following is the high-level structure of cosmos:
 * [Artificial intelligence](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src) :robot: 
+   * [DBSCAN_Clustering](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/DBSCAN_Clustering)
+   * [ISODATA_Clustering](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/ISODATA_Clustering)
+   * [Linear_Regression](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/Linear_Regression)
+   * [Logistic_Regression](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/Logistic_Regression)
+   * [SAT](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/SAT)
+   * [TSP](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/TSP)
+   * [decision_tree](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/decision_tree)
+   * [factorization_machines](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/factorization_machines)
+   * [gaussian_mixture_model](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/gaussian_mixture_model)
+   * [gradient_boosting_trees](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/gradient_boosting_trees)
+   * [hierachical-clustering](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/hierachical-clustering)
+   * [k_Nearest_Neighbours](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/k_Nearest_Neighbours)
+   * [k_means](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/k_means)
+   * [minimax](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/minimax)
+   * [naive_bayes](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/naive_bayes)
+   * [nearest_sequence_memory](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/nearest_sequence_memory/nsm_MATLAB)
+   * [neural_network](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/neural_network)
+   * [principal_component_analysis](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/principal_component_analysis)
+   * [q_learning](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/q_learning)
+   * [random_forests](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/random_forests)
+   * [restricted_boltzmann_machine](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/restricted_boltzmann_machine)
+   * [support_vector_machine](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/support_vector_machine)
+   * [t_distributed_stochastic_neighbor_embedding](https://github.com/OpenGenus/cosmos/tree/master/code/artificial_intelligence/src/t_distributed_stochastic_neighbor_embedding)
+
+
+
+
 * [Backtracking](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src)
 * [Bit manipulation](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src)
 * [Cellular automaton](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src) 🐚 
