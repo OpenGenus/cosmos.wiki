@@ -47,6 +47,27 @@ Following is the high-level structure of cosmos:
 
 
 * [Bit manipulation](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src)
+   * [addition_using_bits](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/addition_using_bits)
+   * [bit_division](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/bit_division)
+   * [byte_swapper](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/byte_swapper)
+   * [convert_number_binary](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/convert_number_binary)
+   * [count_set_bits](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/count_set_bits)
+   * [flip_bits](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/flip_bits)
+   * [hamming_distance](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/hamming_distance)
+   * [invert_bit](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/invert_bit)
+   * [lonely_integer](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/lonely_integer)
+   * [magic_number](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/magic_number)
+   * [maximum_xor_value](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/maximum_xor_value)
+   * [power_of_2](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/power_of_2)
+   * [subset_generation](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/subset_generation)
+   * [sum_binary_numbers](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/sum_binary_numbers)
+   * [sum_equals_xor](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/sum_equals_xor)
+   * [thrice_unique_number](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/thrice_unique_number)
+   * [twice_unique_number](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/twice_unique_number)
+   * [xor_swap](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src/xor_swap)
+
+
+
 * [Cellular automaton](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src) 🐚 
 * [Compression algorithms](https://github.com/OpenGenus/cosmos/tree/master/code/compression/src)
 * [Computational geometry](https://github.com/OpenGenus/cosmos/tree/master/code/computational_geometry/src) :gear: 
