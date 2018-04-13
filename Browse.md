@@ -69,6 +69,16 @@ Following is the high-level structure of cosmos:
 
 
 * [Cellular automaton](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src) 🐚 
+   * [brians_brain](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src/brians_brain)
+   * [conways_game_of_life](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src/conways_game_of_life)
+   * [elementary_cellular_automata](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src/elementary_cellular_automata)
+   * [genetic_algorithm](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src/genetic_algorithm)
+   * [langtons_ant](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src/langtons_ant)
+   * [nobili_cellular_automata](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src/nobili_cellular_automata)
+   * [von_neumann_cellular_automata](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src/von_neumann_cellular_automata)
+
+
+
 * [Compression algorithms](https://github.com/OpenGenus/cosmos/tree/master/code/compression/src)
 * [Computational geometry](https://github.com/OpenGenus/cosmos/tree/master/code/computational_geometry/src) :gear: 
 * [Cryptography](https://github.com/OpenGenus/cosmos/tree/master/code/cryptography/src)
