@@ -30,6 +30,22 @@ Following is the high-level structure of cosmos:
 
 
 * [Backtracking](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src)
+   * [algorithm-x](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/algorithm-x)
+   * [crossword_puzzle](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/crossword_puzzle)
+   * [knight_tour](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/knight_tour)
+   * [m_coloring_problem](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/m_coloring_problem)
+   * [n_queen](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/n_queen)
+   * [number_of_ways_in_maze](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/number_of_ways_in_maze)
+   * [partitions_of_number](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/partitions_of_number)
+   * [partitions_of_set](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/partitions_of_set)
+   * [permutations_of_string](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/permutations_of_string)
+   * [powerset](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/powerset)
+   * [rat_in_a_maze](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/rat_in_a_maze)
+   * [subset_sum](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/subset_sum)
+   * [sudoku_solve](https://github.com/OpenGenus/cosmos/tree/master/code/backtracking/src/sudoku_solve)
+
+
+
 * [Bit manipulation](https://github.com/OpenGenus/cosmos/tree/master/code/bit_manipulation/src)
 * [Cellular automaton](https://github.com/OpenGenus/cosmos/tree/master/code/cellular_automaton/src) 🐚 
 * [Compression algorithms](https://github.com/OpenGenus/cosmos/tree/master/code/compression/src)
